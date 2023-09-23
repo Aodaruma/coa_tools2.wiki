@@ -1,3 +1,0 @@
-- [[Home]]
-- [[memo-for-developers]]
-  - [how does the coa_tools make meshes](making-mesh-operator)
