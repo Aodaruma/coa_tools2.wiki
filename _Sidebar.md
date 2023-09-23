@@ -1,4 +1,3 @@
 -   [[Home]]
 -   [[memo-for-developers]]
--   [[memo-for-developers#memo-for-developers]]
     -   [operators in coa_tools2](operators)
