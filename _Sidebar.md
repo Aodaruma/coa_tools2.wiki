@@ -1,11 +1,11 @@
 -   [Home](Home)
 
-#### For Users
+For Users
 
 -   [Installation](installation)
 -   [trouble shooting](trouble_shooting)
 
-#### For Developers
+For Developers
 
 -   [basic principles](basic_principles)
 -   [FAQ](faq)
