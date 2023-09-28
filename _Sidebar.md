@@ -7,6 +7,6 @@ For Users
 
 For Developers
 
--   [basic principles](basic_principles)
+-   [Basic Principles in COA Tools2](Basic-Principles-in-COA-Tools2)
 -   [FAQ](faq)
 -   [classes in Blender addon](classes)

@@ -7,6 +7,6 @@ Welcome to the coa_tools2 wiki!
 
 # For Developers
 
--   [basic principles](basic_principles)
+-   [Basic Principles in COA Tools2](Basic-Principles-in-COA-Tools2)
 -   [FAQ](faq)
 -   [classes in Blender addon](classes)
