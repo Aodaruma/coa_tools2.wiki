@@ -24,11 +24,15 @@ here's a list of classes in COATools2
 
 COATools2's preference class, written in `coa_tools2/__init__.py`
 
+![sample image of preference](imgs/preference.png)
+
 -   `COATools2Preferences`
 
 ## outliner
 
 COATools2's outliner, which includes Properties for coa_tools and UIList, written in `coa_tools2/outliner.py`
+
+![sample image of outliner](imgs/outliner.png)
 
 -   `COAOutliner`
 -   `COATOOLS2_UL_Outliner`
@@ -67,6 +71,8 @@ operators in `coa_tools2/operators/import_sprite.py`
     -   property group that stores data for importing json
 -   `COATOOLS2_OT_CreateMaterialGroup`
     -   Creates the default COA Tools Node Group
+    -   ![sample image of COA Tools Node Group](imgs/coa_material_node.png)
+    -   ![node group contents](imgs/node_group_contents.png)
 -   `COATOOLS2_OT_ImportSprite`
     -   imports images as a sprite (object), and load json data if json data is selected
 -   `COATOOLS2_OT_ImportSprites`
