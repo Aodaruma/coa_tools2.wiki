@@ -1,5 +1,3 @@
-# classes
-
 here's a list of classes in COATools2
 
 -   [Preferences](#preferences)
