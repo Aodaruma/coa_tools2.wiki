@@ -3,10 +3,10 @@
 For Users
 
 -   [Installation](installation)
--   [trouble shooting](trouble_shooting)
+-   [FAQ/trouble shooting](trouble_shooting)
 
 For Developers
 
 -   [Basic Principles in COA Tools2](Basic-Principles-in-COA-Tools2)
--   [FAQ](faq)
+-   [FAQ for developers](faq-for-developers)
 -   [classes in Blender addon](classes)
